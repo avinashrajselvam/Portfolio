@@ -23,10 +23,10 @@ const config: Config = {
         electric: '#4E9DFF',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', '-apple-system', 'sans-serif'],
-        display: ['var(--font-space-grotesk)', 'system-ui', 'sans-serif'],
-        serif: ['var(--font-cormorant)', 'Georgia', 'serif'],
-        mono: ['var(--font-jetbrains)', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        sans: ['Inter', 'Arial', 'sans-serif'],
+        display: ['Space Grotesk', 'Arial', 'sans-serif'],
+        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+        mono: ['JetBrains Mono', 'SFMono-Regular', 'monospace'],
       },
       backgroundImage: {
         'gold-gradient':
