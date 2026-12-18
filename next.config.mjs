@@ -1,13 +1,16 @@
 /** @type {import('next').NextConfig} */
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const basePath = '/Portfolio';
 
 const nextConfig = {
   output: 'export',
+  basePath,
+  assetPrefix: basePath,
   trailingSlash: true,
-  basePath: basePath || undefined,
-  assetPrefix: basePath ? `${basePath}/` : undefined,
   images: {
     unoptimized: true,
+  },
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
   },
   transpilePackages: ['three', '@react-three/fiber', '@react-three/drei'],
 };
