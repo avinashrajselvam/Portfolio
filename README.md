@@ -1,10 +1,22 @@
-# AVINASHRAJ SELVAM | PORTFOLIO
+# AVINASHRAJ SELVAM | SOVEREIGN AI PORTFOLIO
 
 ### AI ENGINEER · TECHNOLOGY ENTREPRENEUR · BUSINESS LEADER
 
-\<p align="center">   \<a href="[https://github.com/avinashrajselvam/Portfolio](https://github.com/avinashrajselvam/Portfolio)">     \<img src="[https://img.shields.io/badge/EXPLORE-PROJECT-00C9D8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE-PROJECT-00C9D8?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://github.com/avinashrajselvam](https://github.com/avinashrajselvam)">     \<img src="[https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://zentavixpvtltd.com](https://zentavixpvtltd.com)">     \<img src="[https://img.shields.io/badge/ZENTAVIX-VISIT_WEBSITE-D6B779?style=for-the-badge](https://img.shields.io/badge/ZENTAVIX-VISIT_WEBSITE-D6B779?style=for-the-badge)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/avinashrajselvam/Portfolio">
+    <img src="https://img.shields.io/badge/EXPLORE-PROJECT-00C9D8?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/avinashrajselvam">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://zentavixpvtltd.com">
+    <img src="https://img.shields.io/badge/ZENTAVIX-VISIT_WEBSITE-D6B779?style=for-the-badge" />
+  </a>
+</p>
 
-\<p align="center">   \<strong>ENGINEERING INTELLIGENCE. BUILDING INNOVATION. SHAPING THE FUTURE.\</strong> \</p>
+<p align="center">
+  <strong>ENGINEERING INTELLIGENCE. BUILDING INNOVATION. SHAPING THE FUTURE.</strong>
+</p>
 
 ---
 
@@ -114,28 +126,37 @@ SOVEREIGN AI follows an exclusive futuristic executive design direction inspired
 
 ### FRONTEND ENGINEERING
 
-\<p>   \<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss" />
+</p>
 
 ### 3D & VISUAL COMPUTING
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs](https://img.shields.io/badge/Three.js-000000?style=flat-square\&logo=threedotjs)" />
-&#x20; \<img src="[https://img.shields.io/badge/React_Three_Fiber-20232A?style=flat-square](https://img.shields.io/badge/React_Three_Fiber-20232A?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Drei-3D_Toolkit-7C3AED?style=flat-square](https://img.shields.io/badge/Drei-3D_Toolkit-7C3AED?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/GLSL-Custom_Shaders-5586A4?style=flat-square](https://img.shields.io/badge/GLSL-Custom_Shaders-5586A4?style=flat-square)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs" />
+  <img src="https://img.shields.io/badge/React_Three_Fiber-20232A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Drei-3D_Toolkit-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/GLSL-Custom_Shaders-5586A4?style=flat-square" />
+</p>
 
 ### MOTION & INTERACTION
 
-\<p>   \<img src="[https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock](https://img.shields.io/badge/GSAP-88CE02?style=flat-square\&logo=greensock)" />   \<img src="[https://img.shields.io/badge/ScrollTrigger-111111?style=flat-square](https://img.shields.io/badge/ScrollTrigger-111111?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square\&logo=framer)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock" />
+  <img src="https://img.shields.io/badge/ScrollTrigger-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer" />
+</p>
 
 ### DEVELOPMENT ECOSYSTEM
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs" />
+</p>
 
 ---
 
@@ -253,11 +274,21 @@ AI Engineer · Technology Entrepreneur · Founder
 
 Interested in technology innovation, AI solutions, software development, business collaborations and strategic partnerships.
 
-\<p align="center">   \<a href="[https://github.com/avinashrajselvam](https://github.com/avinashrajselvam)">     \<img src="[https://img.shields.io/badge/GITHUB-AVINASHRAJ-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-AVINASHRAJ-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://zentavixpvtltd.com](https://zentavixpvtltd.com)">     \<img src="[https://img.shields.io/badge/ZENTAVIX-PRIVATE_LIMITED-D6B779?style=for-the-badge](https://img.shields.io/badge/ZENTAVIX-PRIVATE_LIMITED-D6B779?style=for-the-badge)" />   \</a>   \<a href="[https://www.techsparkacademy.in](https://www.techsparkacademy.in)">     \<img src="[https://img.shields.io/badge/TECH_SPARK-ACADEMY-00B8D9?style=for-the-badge](https://img.shields.io/badge/TECH_SPARK-ACADEMY-00B8D9?style=for-the-badge)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/avinashrajselvam">
+    <img src="https://img.shields.io/badge/GITHUB-AVINASHRAJ-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://zentavixpvtltd.com">
+    <img src="https://img.shields.io/badge/ZENTAVIX-PRIVATE_LIMITED-D6B779?style=for-the-badge" />
+  </a>
+  <a href="https://www.techsparkacademy.in">
+    <img src="https://img.shields.io/badge/TECH_SPARK-ACADEMY-00B8D9?style=for-the-badge" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
+<p align="center">
 
 ### SOVEREIGN AI
 
@@ -265,4 +296,4 @@ Interested in technology innovation, AI solutions, software development, busines
 
 *An Executive Digital Identity by Avinashraj Selvam.*
 
-\</p>
+</p>
