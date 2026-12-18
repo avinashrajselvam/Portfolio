@@ -12,7 +12,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: 'pages'
+  group: pages
   cancel-in-progress: false
 
 jobs:
@@ -22,25 +22,33 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Build static export
-        run: npm run build
-
-      - name: Ensure .nojekyll in export
-        run: touch out/.nojekyll
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Pages artifact
+      - name: Build static export
+        run: npm run build
+
+      - name: Verify static export output
+        run: |
+          test -f out/index.html || (echo "ERROR: out/index.html missing" && exit 1)
+          test -f out/404.html || (echo "ERROR: out/404.html missing" && exit 1)
+          test -d out/_next || (echo "ERROR: out/_next directory missing" && exit 1)
+          test -f out/images/avinashraj-portrait.jpg || (echo "ERROR: out/images/avinashraj-portrait.jpg missing" && exit 1)
+          touch out/.nojekyll
+          test ! -f out/README.md || (echo "ERROR: README.md should not be inside out/" && exit 1)
+          echo "Verified static export artifacts in ./out"
+          ls -la out
+
+      - name: Upload ONLY the out directory artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
